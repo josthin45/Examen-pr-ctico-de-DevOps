@@ -29,6 +29,14 @@
   <div id="loading" role="status">Cargando tu espacio…</div>
   <noscript>Activa JavaScript para ver tus proyectos.</noscript>
   <div id="app" hidden>
+    <section id="resumen" class="resumen" aria-label="Resumen global de horas usadas">
+      <div class="line">
+        <div><span class="tag">Resumen global</span><div id="globalUsed" class="resumen-used"></div></div>
+        <b id="globalPercent">0 %</b>
+      </div>
+      <div class="track"><div id="globalBar"></div></div>
+      <div class="line caption"><span id="globalDetail"></span><span id="globalRemaining"></span></div>
+    </section>
     <div class="heading">
       <div><span class="tag" id="today"></span><h1>Registro de tiempo</h1></div>
       <button id="addSession" class="primary">＋ Registrar sesión</button>

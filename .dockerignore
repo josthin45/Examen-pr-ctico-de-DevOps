@@ -1,0 +1,10 @@
+.git
+.gitignore
+node_modules
+dist
+.vercel
+.env*
+*.log
+.DS_Store
+supabase/.temp
+supabase/.branches
